@@ -5,35 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rona Darabi</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cloudflare.com">
     <link rel="icon" type="image/png" href="images/logo.png">
   </head>
   <body>
     <main class="home">
         <header>
-            <div class="name"> 
+            <div class="name">
                 <h1 id="first-name">rona</h1>
                 <h1 id="last-name">darabi</h1>
-                <h3 id="farsi-name" lang="farsi">رونا</h3>
+                <h3 id="farsi-name" lang="fa" dir="rtl">رونا</h3>
+
+                <img class="img circle" src="images/circle.svg" alt="">
             </div>
-            <nav>
+
+            <button class="menu-toggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="menu-backdrop" aria-hidden="true"></div>
+
+            <nav id="navigation">
+                <button class="menu-close" aria-label="Close menu">
+                    <span></span>
+                    <span></span>
+                </button>
+
                 <a href="mailto:ronadarabi@gmail.com">contact</a>
                 <a href="docs/cv.pdf" target="_blank">cv</a>
+                <a href="https://www.linkedin.com/in/rona-darabi/"
+                    class="linkedin-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <img src="images/linkedin.svg" alt="">
+                </a>
             </nav>
         </header>
 
-        <div class="imgs" aria-hidden="true">
-            <img class="img logo" src="images/main.svg" alt="">
-            <img class="img bottom-left" src="images/bottom-left.svg" alt="">
-            <img class="img bottom-middle" src="images/bottom-middle.svg" alt="">
-            <img class="img circle" src="images/circle.svg" alt="">
-        </div>
         
         <section class="intro">
             <p id="bio">I'm a Master's student at Columbia University studying computer science. I am interested in mitigating the sociotechnical harms of emerging technologies.</p>
             <br>
             <p id="for-fun">Outside of research, I host a radio show at Columbia University and am an avid physical media collector.</p>
         </section>
+
+        <div class="imgs" aria-hidden="true">
+            <img class="img logo" src="images/main.svg" alt="">
+            <img class="img bottom-middle"
+                src="images/bottom-middle.svg" alt="">
+        </div>
 
         <section class="publications">
             <h2>publications</h2>
@@ -57,7 +82,10 @@
                 </div>
             </article>
         </section>
+
+        <img class="img bottom-left" src="images/bottom-left.svg" alt="">
         <footer>© 2026 Rona Darabi. Designed by <a href="https://www.linkedin.com/in/neda-emdad/" target="_blank">Neda Emdad</a>.</footer>
     </main>
+    <script src="script.js"></script>
   </body>
 </html>
